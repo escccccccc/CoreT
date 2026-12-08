@@ -1,3 +1,7 @@
+2026-12-8
+    Added support for bypassing VAN152 and Delay Ban restrictions.
+    Important: Riot Vanguard must be completely uninstalled for ES to function properly.
+
 2026-11-19
     Fixed the injection issue.
 
