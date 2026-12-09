@@ -1,3 +1,11 @@
+2026-12-9
+    Updated to version 16.24.845.1217
+    Damage values updated
+    Improved Evade
+    Added AI prediction (currently in testing).
+    Fixed numerous champion scripts.
+    Improved the HUD.
+
 2026-12-8
     Added support for bypassing VAN152 and Delay Ban restrictions.
     Important: Riot Vanguard must be completely uninstalled for ES to function properly.
